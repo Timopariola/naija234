@@ -1,0 +1,7 @@
+naija234/
+  apps/
+    api/
+    web/
+    mobile/
+  supabase/
+    schema.sql
